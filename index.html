@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUTUREPATH - Student Career Guidance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2>FUTUREPATH</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#careers">Careers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+</section>
+    <section id="home" class="hero">
+        <h1>Discover Your Future</h1>
+        <p>Explore your interests. Discover career opportunities.</p>
+        <p>Build your skills and achieve your dreams.</p>
+        <a href="#student-form" class="btn">Start Your Journey</a>
+    </section>
+    <section id="student-form">
+    <h2>Student Career Assessment</h2>
+    <p>Enter your details to discover your career path.</p>
+
+    <form id="careerForm">
+
+        <label>Student Name</label>
+        <input type="text" id="studentName"
+        placeholder="Enter your full name" required>
+
+        <label>Select Your Branch</label>
+        <select id="branch" required>
+            <option value="">Choose your branch</option>
+            <option value="DCME">DCME / Computer Engineering</option>
+            <option value="ECE">ECE</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label>Choose Your Interest</label>
+        <select id="interest" required>
+            <option value="">Select your interest</option>
+            <option value="software">Programming and Software</option>
+            <option value="web">Web Designing</option>
+            <option value="government">Government Jobs</option>
+            <option value="networking">Networking and Computers</option>
+        </select>
+
+        <label>Marks Percentage</label>
+        <input type="number" id="marks"
+        placeholder="Enter marks (0-100)"
+        min="0" max="100" required>
+
+        <button type="submit" class="btn">
+            Generate My Career Path
+        </button>
+
+    </form>
+    <div id="careerResult"></div>
+    </section>
+    <section id="about">
+        <h2>About FUTUREPATH</h2>
+        <p>
+            FUTUREPATH is a Student Career Guidance System
+            designed to help students identify their interests
+            and explore suitable career opportunities.
+        </p>
+    </section>
+
+    <section id="careers">
+        <h2>Explore Your Career</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Software Development</h3>
+                <p>Explore programming and software careers.</p>
+            </div>
+
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>Learn how to create websites and web applications.</p>
+            </div>
+
+            <div class="card">
+                <h3>Government Jobs</h3>
+                <p>Discover government job opportunities.</p>
+            </div>
+
+            <div class="card">
+                <h3>Networking</h3>
+                <p>Explore computer networks and IT support.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Start Building Your Future</h2>
+        <p>Your future starts with the right guidance!</p>
+    </section>
+
+    <footer>
+        <p>© 2026 FUTUREPATH | Student Career Guidance System</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
